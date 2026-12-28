@@ -1,0 +1,12 @@
+packages:
+  - .
+nodeLinker: hoisted
+autoInstallPeers: false
+allowBuilds:
+  '@google/genai': false
+  protobufjs: false
+  '@google/genai@2.21.0': false
+  protobufjs@7.6.6: false
+  dsh-office-kit: true
+onlyBuiltDependencies:
+  - dsh-office-kit

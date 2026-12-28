@@ -1,0 +1,9 @@
+{
+  "opacity": 1,
+  "blur": 2,
+  "panelAlpha": 0.3,
+  "backdropBlur": 12,
+  "fill": "cover",
+  "scrimAlpha": 0.3,
+  "enabled": false
+}

@@ -1,0 +1,35 @@
+{
+  "dsh-find-plugin@0.4.0": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-agent-compare@4.1.0": [
+    "0.4.0-rc.1"
+  ],
+  "@xiaoyuyu6420/dsh-backup@0.15.1": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-cron-panel@0.1.23": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-automation@0.2.0-alpha.0": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-windows-parallel-mcp@0.40.0": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-dream-skin@11.3.0": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-vscode-themes2@1.2.0": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-quartz@0.4.3": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-theme-palette@1.13.7": [
+    "0.4.0-rc.1"
+  ],
+  "dsh-claude-desktop-theme@0.13.3": [
+    "0.4.0-rc.1"
+  ]
+}
